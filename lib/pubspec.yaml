@@ -1,0 +1,33 @@
+name: botones
+description: "Proyecto de la Actividad 02 sobre interacción con botones y widgets con estado."
+# La siguiente línea evita que el paquete se publique accidentalmente en pub.dev.
+publish_to: 'none' # Elimina esta línea si deseas publicar en pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # El paquete cupertino_icons permite usar íconos de iOS
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Reglas de estilo recomendadas
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ===================================================================
+  # ========== INICIO DE LA MODIFICACIÓN PARA LA ACTIVIDAD 02 =========
+  # ===================================================================
+  assets:
+    - images/
+  # ===================================================================
+  # =========== FIN DE LA MODIFICACIÓN PARA LA ACTIVIDAD 02 ===========
+  # ===================================================================
